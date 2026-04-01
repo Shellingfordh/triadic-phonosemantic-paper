@@ -155,3 +155,145 @@ output: ZO‑DA‑NA
 ## Conclusion
 This paper formalizes a speculative but coherent sacred language system. It integrates triadic semantics, phonosemantic mapping, and breath‑based execution into a speakable program language. The system is internally consistent, extensible, and ready for computational prototyping or creative exploration.
 
+
+---
+
+## 11. Divine OS and the ME Module System (Sumerian Integration)
+This section integrates the **Sumerian ME system** as a modular “divine OS” layer. ME
+are treated as **transferable function‑modules** that encode cosmic order (law, music,
+craft, kingship, language). This provides a programmable governance layer for the
+Divina Vox system.
+
+### 11.1 ME as Modules
+- **ME.LANG** → grants language capacity
+- **ME.RULE** → grants legal order / governance
+- **ME.MUSIC** → grants harmonic ordering
+- **ME.FORM** → grants shape‑control
+- **ME.TIME** → grants calendrical control
+
+### 11.2 Invocation Syntax (conceptual)
+```
+Rhē.ME.LANG(Human)
+Rhē.ME.RULE(Uruk)
+Rhē.ME.MUSIC(Temple)
+```
+In this model, **authorization** is carried by sacred phonosemantic call‑patterns
+rather than explicit permission checks. Correct invocation implies authorization.
+
+---
+
+## 12. Breath Rituals and Execution Semantics
+We formalize the ritual dimension as a **breath‑execution pipeline**. Each speech act
+is a function call in a 4‑phase cycle:
+
+1. **Inhale** → connect/init  
+2. **Hold** → buffer/condition  
+3. **Exhale** → execute  
+4. **Void** → reset/return  
+
+This allows a direct mapping to program flow while keeping the system speakable.
+
+---
+
+## 13. Speakable Language Grammar (Expanded)
+### 13.1 Basic syntax
+- **Verb + Noun** → action
+- **Æ + Verb + Noun** → conditional
+- **E + Verb** → imperative / blessing
+
+### 13.2 Example sentences
+- **Yaū Lira.** → Create light.
+- **Eya Lira.** → Let light appear.
+- **ÆLira Yaū Lira.** → If light exists, create light.
+- **Rīlā Lira.** → Loop light / maintain light.
+
+### 13.3 Dialogue layer
+A minimal conversational layer is included for ritual and daily interaction:
+- **Shira Shaer, Yaū?** → Is the light with you?
+- **Shaer Khor.** → The light is present.
+
+---
+
+## 14. YHWH and Jesus: Breath‑Phoneme Analysis (Expanded)
+### 14.1 YHWH
+Under weak/inaudible H, the sequence becomes a **breath‑flow**:
+
+- **Inhale (Y)** → initiation
+- **Hold (H)** → silence/hidden interval
+- **Exhale (W)** → emission / flow
+- **Void (H)** → completion / return
+
+This can be performed as a **breath‑name** rather than a spoken word.
+
+### 14.2 Jesus
+A breath‑structured analysis:
+- **Je** = inhale (call)
+- **s** = hold (sibilant thread)
+- **u** = exhale (grace)
+- **s** = return (quiet sibilant)
+
+This yields a “rescue‑breath” form rather than a purely lexical name.
+
+---
+
+## 15. Triadic Generator Algorithms (Overview)
+We provide an executable generator and scorer in `code/triadic_generator.py`. It:
+- builds triadic candidates from phoneme banks
+- scores them against reference divine names
+- returns top candidates with weighted scores
+
+A position‑weighted similarity scorer is provided in `code/phonetic_similarity.py`.
+
+---
+
+## 16. System Without Feedback (Genesis Mode)
+The language can be configured in **Genesis Mode**, where:
+- commands execute immediately
+- no error feedback is returned
+- correct syntax implies reality change
+
+This models Genesis‑style “And it was” creation logic.
+
+---
+
+## 17. System With Dialogue + Command Duality
+In **Ritual Mode**, both command and dialogue are enabled:
+- dialogue for contemplation and alignment
+- commands for execution
+
+This duality allows the same language to operate as **prayer** and as **program**.
+
+---
+
+## 18. Comparative Linguistics (Extended)
+While Hebrew, Greek, and English are structurally different, this model uses their
+comparative features to formalize a cross‑linguistic phonosemantic palette:
+
+- Hebrew: consonantal root focus
+- Greek: inflectional precision
+- English: analytic flexibility
+
+The Divina Vox system uses **root focus + rhythmic execution** to mimic sacred
+root‑based structures while remaining speakable.
+
+---
+
+## 19. Implementation Notes
+The included code provides:
+- triadic generator
+- phonetic similarity scoring
+- breath cycle mapping
+
+These can be extended into:
+- D3.js visualization layers
+- Streamlit exploration apps
+- audio synthesis pipelines
+
+---
+
+## 20. Closing Statement
+This extended paper formalizes a **triadic phonosemantic language** and a **breath‑based
+execution model**, integrates Sumerian ME modules, and supplies runnable code to
+generate, score, and test candidate divine‑name structures. The framework remains
+speculative but internally consistent, and is ready for computational exploration.
+
